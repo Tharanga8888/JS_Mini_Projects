@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple Calendar UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calendar">
+    <div class="calendar-header">
+      <button onclick="prevMonth()">&#8592;</button>
+      <h2 id="monthYear">Month Year</h2>
+      <button onclick="nextMonth()">&#8594;</button>
+    </div>
+    <div class="calendar-days">
+      <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div>
+      <div>Thu</div><div>Fri</div><div>Sat</div>
+    </div>
+    <div id="calendarDates" class="calendar-dates">
+      <!-- Dates will be generated here -->
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
